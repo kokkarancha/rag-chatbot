@@ -1,0 +1,13 @@
+pymupdf>=1.24
+pytesseract>=0.3.10
+pillow>=10.0
+sentence-transformers>=3.0
+qdrant-client>=1.10
+openai>=1.30
+streamlit>=1.36
+fastapi>=0.110
+uvicorn>=0.29
+langdetect>=1.0.9
+numpy
+pandas
+python-dotenv
